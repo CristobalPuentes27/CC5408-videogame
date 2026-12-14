@@ -1,9 +1,10 @@
-[gd_scene load_steps=3 format=3 uid="uid://ctnfbof2m7iux"]
+[gd_scene format=3 uid="uid://ctnfbof2m7iux"]
 
 [ext_resource type="Theme" uid="uid://dvrlrw5011u4k" path="res://themes/main_menu_theme.tres" id="1_4pl3l"]
 [ext_resource type="Script" uid="uid://dht25afr85k8y" path="res://script/main_menu_ui.gd" id="2_4pl3l"]
+[ext_resource type="PackedScene" uid="uid://cg7hlpaf1rlqj" path="res://scenes/interface/background.tscn" id="3_bf2a3"]
 
-[node name="Main Menu UI" type="Control"]
+[node name="Main Menu UI" type="Control" unique_id=1409929406]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,7 +14,7 @@ grow_vertical = 2
 theme = ExtResource("1_4pl3l")
 script = ExtResource("2_4pl3l")
 
-[node name="PanelContainer" type="PanelContainer" parent="."]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1237524255]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -21,7 +22,10 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+[node name="Background" parent="PanelContainer" unique_id=419519721 instance=ExtResource("3_bf2a3")]
+position = Vector2(-456, 443)
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=934793165]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -30,31 +34,31 @@ theme_override_constants/margin_top = 30
 theme_override_constants/margin_right = 30
 theme_override_constants/margin_bottom = 30
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=304536335]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=801975806]
 layout_mode = 2
 text = "Biot-Savart
 "
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Play" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Play" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=745637612]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 4
 text = "Play"
 
-[node name="Credits" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Credits" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1813036495]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 4
 text = "Credits"
 
-[node name="Quit" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Quit" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=878694300]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 4

@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://4bl7df5isy4c"]
+[gd_resource type="TileSet" format=3 uid="uid://4bl7df5isy4c"]
 
 [ext_resource type="Texture2D" uid="uid://btique2dtnlwj" path="res://assets/Reploid_Pack/TileSets/Midground_RP1 (16x16).png" id="1_p8bm1"]
 
